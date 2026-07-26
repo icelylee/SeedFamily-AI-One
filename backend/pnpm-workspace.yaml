@@ -1,0 +1,3 @@
+# pnpm 11：允许依赖执行 install 构建脚本
+allowBuilds:
+  '@nestjs/core': true

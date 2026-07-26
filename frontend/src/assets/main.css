@@ -1,0 +1,36 @@
+/**
+ * 全局样式
+ * 用途：基础排版与后台布局辅助类
+ */
+:root {
+  --sf-bg: #f5f7fa;
+  --sf-primary: #2f6f4e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--sf-bg);
+  color: #1f2d3d;
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.page-title {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
